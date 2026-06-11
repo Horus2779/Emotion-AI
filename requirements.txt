@@ -1,0 +1,40 @@
+# ============================================================
+#  EMOTION AI - requirements.txt
+#  Instale com: pip install -r requirements.txt
+# ============================================================
+
+# ── Processamento de Áudio ───────────────────────────────────
+librosa==0.10.2          # Análise de sinais de áudio e extração de features
+soundfile==0.12.1        # Leitura/escrita de arquivos de áudio (WAV, FLAC, OGG)
+sounddevice==0.4.6       # Captura de áudio em tempo real via microfone
+pyaudio==0.2.14          # Backend alternativo para captura de microfone
+
+# ── Machine Learning / Deep Learning ────────────────────────
+tensorflow==2.15.0       # Framework de deep learning principal
+keras==2.15.0            # Interface de alto nível para TensorFlow
+scikit-learn==1.4.2      # Métricas, split de dados, pre-processamento
+numpy==1.26.4            # Computação numérica base
+scipy==1.13.0            # Filtros de sinal e funções científicas
+
+# ── Visualização ─────────────────────────────────────────────
+matplotlib==3.8.4        # Plots e espectrogramas
+seaborn==0.13.2          # Plots estatísticos (matriz de confusão)
+
+# ── API REST ─────────────────────────────────────────────────
+flask==3.0.3             # Framework web para a API
+flask-cors==4.0.0        # Permite requisições cross-origin (Laravel/PHP)
+flask-restful==0.3.10    # Extensão REST para Flask
+werkzeug==3.0.3          # Utilitários WSGI (incluído com Flask)
+
+# ── Banco de Dados ───────────────────────────────────────────
+sqlalchemy==2.0.30       # ORM para Python
+alembic==1.13.1          # Migrations de banco de dados
+psycopg2-binary==2.9.9   # Driver PostgreSQL (opcional, para produção)
+
+# ── Utilitários ──────────────────────────────────────────────
+python-dotenv==1.0.1     # Carregar variáveis de ambiente do .env
+pydantic==2.7.1          # Validação de dados da API
+tqdm==4.66.4             # Barra de progresso no treinamento
+joblib==1.4.2            # Salvar/carregar objetos Python (scaler, encoder)
+pandas==2.2.2            # Manipulação de dados e datasets
+requests==2.32.2         # HTTP requests (download de datasets)
